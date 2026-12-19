@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2c1029" />
+  <meta name="description" content="D'Xplorer Cakes — exploring the world of your bakes imagination. Discover elegant celebration cakes, fresh bakes and pastries in Lagos." />
+  <title>D'Xplorer Cakes — Made for the moments that matter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="announcement">A little sweetness goes a long way. <a href="#collections">Explore our collection <span>↗</span></a></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="D'Xplorer Cakes home">
+      <span class="brand-mark">D<span>✳</span></span>
+      <span class="brand-name">D'XPLORER <small>CAKES & CATERING</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#collections">Our creations</a>
+      <a href="#story">Our story</a>
+      <a href="#experience">The experience</a>
+      <a href="#locations">Find a store</a>
+    </nav>
+    <button class="cart-trigger" id="openCart" aria-label="Open order bag">Your bag <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> THE ART OF CELEBRATION</p>
+        <h1>Make room<br>for <em>something</em><br>beautiful.</h1>
+        <p class="hero-intro">From the first swirl of buttercream to the final slice shared with loved ones, we make every moment a little more memorable.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#collections">Explore our creations <span>↗</span></a>
+          <a class="text-link" href="#custom-order">Create something custom <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>Thoughtfully baked. Beautifully remembered.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="image-stamp"><span>BAKED WITH</span><strong>♡</strong><span>INTENTION</span></div>
+        <div class="vertical-caption">A LITTLE MAGIC IN EVERY DETAIL — LAGOS, NIGERIA</div>
+      </div>
+      <div class="hero-bottom">01 <span></span> MADE FOR THE MOMENTS THAT MATTER</div>
+    </section>
+
+    <section class="intro-strip">
+      <p>NOT JUST CAKE. <em>A FEELING.</em></p>
+      <p>Celebrations, everyday rituals, and all the sweet moments in between.</p>
+    </section>
+
+    <section class="collections section-pad" id="collections">
+      <div class="section-heading">
+        <div><p class="eyebrow">A TASTE OF OUR WORLD</p><h2>Find your <em>favourite.</em></h2></div>
+        <p class="section-aside">A little something for every kind of occasion. Explore the collection and tell us what catches your eye.</p>
+      </div>
+      <div class="filter-row" id="filters">
+        <button class="filter active" data-filter="all">Everything</button>
+        <button class="filter" data-filter="celebration">Celebration cakes</button>
+        <button class="filter" data-filter="wedding">Wedding</button>
+        <button class="filter" data-filter="pastry">Bakery & pastries</button>
+        <button class="filter" data-filter="treats">Sweet treats</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="catalog-note">Every creation can be tailored to your occasion. Prices and availability are confirmed with our team before your order is finalised.</p>
+    </section>
+
+    <section class="quote-band">
+      <div class="quote-image"></div>
+      <div class="quote-copy">
+        <p class="eyebrow">THE D'XPLORER SIGNATURE</p>
+        <h2>Some moments<br>deserve <em>more</em><br>than ordinary.</h2>
+        <p>We believe the details matter. The finish, the flavour, the feeling when the cake arrives. That's where the magic lives.</p>
+        <a class="text-link light-link" href="#custom-order">Let's make your moment <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="custom section-pad" id="custom-order">
+      <div class="custom-copy">
+        <p class="eyebrow">MADE JUST FOR YOU</p>
+        <h2>Dream it.<br><em>We'll bake it.</em></h2>
+        <p>Have a picture in your head? A celebration coming up? Tell us a little about it and our team will help bring your idea to life.</p>
+        <ul class="custom-points">
+          <li><span>01</span> Tell us about your occasion</li>
+          <li><span>02</span> Share your inspiration and details</li>
+          <li><span>03</span> We'll get back with a quote</li>
+        </ul>
+      </div>
+      <form class="custom-form" id="customForm">
+        <div class="form-top"><span>YOUR CUSTOM ORDER</span><span>LET'S BEGIN ↗</span></div>
+        <label>Your name<input required name="name" placeholder="How should we address you?" /></label>
+        <div class="form-two">
+          <label>Phone number<input required name="phone" type="tel" placeholder="+234 ..." /></label>
+          <label>Occasion<select name="occasion" required><option value="">Choose one</option><option>Birthday</option><option>Wedding</option><option>Anniversary</option><option>Corporate event</option><option>Other celebration</option></select></label>
+        </div>
+        <div class="form-two">
+          <label>Needed by<input required name="date" type="date" /></label>
+          <label>Serving size<input name="size" placeholder="e.g. 20 people" /></label>
+        </div>
+        <label>Tell us what you're imagining<textarea required name="details" rows="4" placeholder="Flavours, colours, design ideas, inspiration..."></textarea></label>
+        <button class="button button-dark submit-button" type="submit">Send custom cake enquiry <span>↗</span></button>
+        <small class="form-footnote">Submitting opens WhatsApp so our team can discuss your request.</small>
+      </form>
+    </section>
+
+    <section class="story section-pad" id="story">
+      <div class="story-image"></div>
+      <div class="story-copy">
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>Exploring the world of your <em>bakes imagination.</em></h2>
+        <p>At D'Xplorer Cakes, we see baking as a way to make memories. From elegant wedding centrepieces to the everyday treats you reach for just because, every bake is an opportunity to create something worth sharing.</p>
+        <p>Our world is built around creativity, care and the joy of a beautifully made treat.</p>
+        <a class="text-link" href="#locations">Come say hello <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience-head"><p class="eyebrow">MORE THAN A BAKERY</p><h2>Good things are <em>always</em><br>happening here.</h2></div>
+      <div class="experience-grid">
+        <article><span>01 / CELEBRATE</span><h3>Life's big<br>little moments.</h3><p>Thoughtful cakes for birthdays, weddings, milestones and everything worth celebrating.</p></article>
+        <article><span>02 / INDULGE</span><h3>Fresh from<br>our ovens.</h3><p>Explore our world of breads, pastries and bakery favourites, made for the everyday.</p></article>
+        <article><span>03 / GATHER</span><h3>Bring everyone<br>to the table.</h3><p>Make your gathering memorable with catering for special occasions and events.</p></article>
+      </div>
+    </section>
+
+    <section class="locations section-pad" id="locations">
+      <div class="section-heading"><div><p class="eyebrow">COME FIND US</p><h2>There's a little <em>joy</em><br>near you.</h2></div><p class="section-aside">Drop by, pick up something lovely, or get in touch to plan your next celebration.</p></div>
+      <div class="location-grid">
+        <article><span class="location-no">01</span><p class="eyebrow">OMOLE · LAGOS</p><h3>Omole Phase 2</h3><p>764A, Somide Odujinrin Avenue,<br>Omole Phase 2, Lagos.</p><a target="_blank" rel="noreferrer" href="https://www.google.com/maps/search/?api=1&query=764A+Somide+Odujinrin+Avenue+Omole+Phase+2+Lagos">Get directions ↗</a></article>
+        <article><span class="location-no">02</span><p class="eyebrow">LEKKI · LAGOS</p><h3>Lekki</h3><p>Super Savers, Osapa London,<br>Jakande, Lekki, Lagos.</p><a target="_blank" rel="noreferrer" href="https://www.google.com/maps/search/?api=1&query=Super+Savers+Osapa+London+Jakande+Lekki+Lagos">Get directions ↗</a></article>
+        <article class="location-contact"><p class="eyebrow">LET'S TALK CAKE</p><h3>We'd love<br>to hear from you.</h3><p>Call or WhatsApp our team for orders and enquiries.</p><a href="tel:+2348127034480">+234 812 703 4480 ↗</a><small>Daily · 8:00am – 9:00pm (confirm before visiting)</small></article>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">YOUR NEXT SWEET MOMENT STARTS HERE</p>
+      <h2>Let's make it<br><em>unforgettable.</em></h2>
+      <a class="button button-light" href="#collections">Explore the collection <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">D<span>✳</span></span><span class="brand-name">D'XPLORER <small>CAKES & CATERING</small></span></a>
+    <p>Exploring the world of your bakes imagination.</p>
+    <div class="footer-links"><a href="#collections">Creations</a><a href="#custom-order">Custom orders</a><a href="https://www.instagram.com/dxplorercakes/" target="_blank" rel="noreferrer">Instagram ↗</a></div>
+    <small>© <span id="year"></span> D'Xplorer Cakes. All sweetness reserved.</small>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your order bag</h2></div><button id="closeCart" aria-label="Close bag">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart">Your bag is waiting for something sweet.</div></div>
+    <div class="drawer-bottom"><p>Pricing is confirmed by our team based on design, size and availability.</p><button class="button button-dark" id="checkoutButton">Continue to order enquiry <span>↗</span></button></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
